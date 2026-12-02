@@ -1,6 +1,11 @@
-Agenda 1 - Set up the github (repository)
-a] new envi
-b] setup.py
-c] requirements.txt
+Agenda 1 - Set up the github (repository) and setup.py file
+a] new envi (venv file) (create -p venv python==3.8 -y)
+b] creating req file, .gitignore, readme
+c] setup.py (responsible for creating machine learning application as a package and deploy easily)
+users can access the setup.py file and it is an installable python package
+d] requirements.txt (All the required libraries for the project are stored in the req file)
 src folder and build the package
+
+Agenda 2 - Project structure
+a] Data Ingestion, Tranformation, and train/test pipeline
 
