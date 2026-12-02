@@ -1,4 +1,4 @@
-Agenda 1 - Set up the github (repository) and setup.py file
+Agenda 1 - Set up the github (repository) 
 a] new envi (venv file) (create -p venv python==3.8 -y)
 b] creating req file, .gitignore, readme
 c] setup.py (responsible for creating machine learning application as a package and deploy easily)
@@ -8,4 +8,11 @@ src folder and build the package
 
 Agenda 2 - Project structure
 a] Data Ingestion, Tranformation, and train/test pipeline
+B] Writing custom exceptions for handling the exceptions and display the 
+script name, line number, error message.
+c] logger file used to track events, debug issues, and record application activity.
 
+Agenda 3 - Machine Learning
+a] Exploratory Data Analysis - EDA through dataset to understand the structure, Dataset info, Data collection, Data preprcoessing, Data visualization, univariate/bivariate analysis
+b] Model training - Data tranformation, outlier analysis, Model selection,
+Model training, model evaluation 
